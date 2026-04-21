@@ -45,7 +45,7 @@ def prepare_requests(data):
     return requests
 
 def main():
-    model_name = "HuyTran1301/Deepseek_SimPO_ApiDeprecated"
+    model_name = "HuyTran1301/Deepseek_PROD_ApiDeprecated"
     script_dir = os.path.dirname(os.path.abspath(__file__))
     dataset_path = os.path.join(script_dir, "dataset", "all.json")
     
